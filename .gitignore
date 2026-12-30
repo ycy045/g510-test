@@ -1,0 +1,27 @@
+# 依赖与缓存
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 构建产物
+dist/
+build/
+target/
+
+# 日志
+*.log
+
+# 环境变量与密钥
+.env
+.env.local
+*.pem
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.idea/
+.vscode/
